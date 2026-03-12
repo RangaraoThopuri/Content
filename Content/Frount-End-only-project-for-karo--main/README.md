@@ -1,0 +1,72 @@
+# Karo Pitch Demo Website
+
+This is a demo landing page website created for the Karo Pitch intern assignment by KaroStartup.
+
+## Project Overview
+
+Karo Pitch is designed as a platform where early-stage founders from across India, especially from Tier-2, Tier-3 cities and Bharat, can pitch their startups directly to investors.
+
+This demo homepage is built to present Karo Pitch as a clean, modern, investor-focused platform that explains the vision clearly and encourages startups to apply.
+
+## Features
+
+- Modern hero section with strong headline and CTA
+- About Karo Pitch section
+- 4-step "How It Works" process
+- Founder eligibility categories
+- Investor-focused section
+- Featured startup cards
+- About KaroStartup section
+- Final call-to-action
+- Responsive design for desktop and mobile
+- Lightweight animations and interactions using JavaScript
+
+## Tech Stack
+
+- HTML
+- CSS
+- JavaScript
+
+## Files Included
+
+- `index.html` – main homepage structure
+- `styles.css` – styling and responsive design
+- `script.js` – interactive effects and animations
+- `submission-note.md` – short assignment note
+
+## How to Run Locally
+
+1. Download or clone the project
+2. Open `index.html` in any web browser
+
+## Deployment
+
+This project can be deployed easily on:
+
+- Netlify
+- GitHub Pages
+- Vercel
+
+## Design Approach
+
+The design was created to feel premium, modern, and investor-facing rather than like a generic startup template.  
+It uses:
+
+- editorial-style typography
+- layered gradients
+- glassmorphism-inspired cards
+- startup ecosystem visual tone
+- clear content hierarchy
+- mobile-friendly layout
+
+The messaging focuses on Bharat founders, startup discovery, investor access, and funding opportunities.
+
+## Submission Note
+
+Tool used: ChatGPT-assisted HTML, CSS, and JavaScript build.
+
+The homepage was designed to show Karo Pitch as a Bharat-first startup discovery and pitch platform that can help founders gain visibility, investor access, and funding opportunities.
+
+## Author
+
+Created as part of the Karo Pitch Intern Assignment.
